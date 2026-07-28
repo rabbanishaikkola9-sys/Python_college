@@ -22,4 +22,5 @@ print(name.capitalize())
 s = "hello"
 s =  "H"+ s[1:]
 print(s)
+print(len(s),type(s))
 

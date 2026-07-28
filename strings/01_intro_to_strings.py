@@ -7,7 +7,7 @@ print(name[4])
 print(name[5])
 print(name[6])
 print(name.endswith("na"))
-print(name[0::3])
+print(name[0::3])k
 print(name,type(name))
 print(f"The length of the {name} is {len(name)}")
 print(name.find("r"))
